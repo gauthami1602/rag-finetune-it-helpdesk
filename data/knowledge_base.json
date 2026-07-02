@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Setting Up a Mobile Device for Company Email",
+    "content": "Prerequisites: A company-issued or approved mobile device with the Outlook Mobile app installed, your company email address, and your network password. Steps: First, ensure your mobile device is connected to Wi-Fi or has cellular data enabled. Second, download the Outlook Mobile app from the App Store or Google Play Store. Third, open the app and enter your full company email address. Fourth, when prompted, enter your network password (the same one you use to log into your work computer). Fifth, approve the multi-factor authentication (MFA) prompt sent to your device. Once complete, your company email, calendar, and contacts will sync automatically. If you encounter a 'certificate not trusted' error, contact the IT helpdesk to have your device enrolled in Mobile Device Management (MDM)."
+  },
+  {
+    "id": 2,
+    "title": "Resetting a Forgotten PIN",
+    "content": "If you have forgotten your PIN, you can reset it using our self-service PIN Reset Portal. Steps: First, navigate to the internal IT portal at itportal.company.com. Second, click 'Forgot PIN' on the login screen. Third, verify your identity using your employee ID and a one-time code sent to your registered mobile number or personal email. Fourth, once verified, you will be prompted to create a new 6-digit PIN. Fifth, confirm the new PIN by entering it a second time. Your PIN will be active within 5 minutes. If you do not have access to your registered mobile number or email, you must contact the IT helpdesk directly with photo ID for manual verification."
+  },
+  {
+    "id": 3,
+    "title": "Configuring VPN Access for Remote Workers",
+    "content": "Overview: This article provides step-by-step instructions for setting up VPN access on your laptop so you can securely connect to company resources while working remotely. Prerequisites: A company laptop with the GlobalProtect VPN client installed, and your network credentials. Steps: First, open the GlobalProtect application from your system tray. Second, enter the portal address: vpn.company.com. Third, enter your network username and password when prompted. Fourth, approve the MFA push notification on your phone. Fifth, once connected, you will see a green checkmark indicating a secure connection. Common issues: If the connection fails with a 'gateway unreachable' error, check that your home internet connection is stable and try reconnecting. If MFA prompts do not arrive, ensure your phone has cellular or Wi-Fi connectivity."
+  },
+  {
+    "id": 4,
+    "title": "Requesting Software Installation on a Work Computer",
+    "content": "Employees who need new software installed on their work computer must submit a request through the IT Service Catalog rather than installing software directly, as most accounts do not have administrator privileges. Steps: First, log into the IT Service Catalog portal. Second, search for the software you need in the catalog. Third, if the software is listed, click 'Request Install' and provide a business justification. Fourth, your manager will receive an approval request. Fifth, once approved, IT will remotely install the software, typically within one business day. If the software is not listed in the catalog, submit a 'New Software Request' ticket instead, which requires a security review that can take 3-5 business days."
+  },
+  {
+    "id": 5,
+    "title": "Troubleshooting Slow Wi-Fi in the Office",
+    "content": "If you are experiencing slow Wi-Fi speeds in the office, try the following steps before submitting a ticket. First, forget the Wi-Fi network on your device and reconnect using the current password, which is posted on the IT intranet page and changes monthly. Second, move closer to an access point, as signal strength drops significantly in conference rooms far from the nearest router. Third, check if the slowness affects a specific website or all sites; slowness limited to one site is likely not a network issue. Fourth, run a speed test using the internal speedtest.company.com tool. If speeds are below 20 Mbps consistently across multiple locations, submit a ticket to the Network team with your building and floor number."
+  },
+  {
+    "id": 6,
+    "title": "Setting Up a New Employee Workstation",
+    "content": "This article is intended for IT staff provisioning workstations for new hires. Steps: First, image the laptop using the standard corporate image via the imaging server. Second, join the device to the company domain. Third, install the standard software bundle, which includes Office 365, the VPN client, antivirus software, and the ticketing system agent. Fourth, create the employee's network account in Active Directory using the naming convention firstname.lastname. Fifth, assign appropriate group memberships based on the employee's department, as specified in the onboarding ticket. Sixth, generate a temporary password and PIN, and include these in the welcome packet along with instructions for first-time login."
+  },
+  {
+    "id": 7,
+    "title": "Recovering a Locked Active Directory Account",
+    "content": "Accounts are automatically locked after 5 failed login attempts within a 15-minute window, as a security measure. Steps for self-service unlock: First, wait 30 minutes, after which most accounts unlock automatically. Second, if you need immediate access, use the Account Unlock tool on the IT portal, which requires answering your pre-configured security questions. Third, if you cannot answer your security questions, you must call the IT helpdesk and verify your identity with your manager's name and employee ID. Note: Repeated lockouts within a short period may trigger a security review and temporary account suspension pending manual verification."
+  },
+  {
+    "id": 8,
+    "title": "Setting Up Multi-Factor Authentication (MFA)",
+    "content": "All employees are required to enroll in Multi-Factor Authentication (MFA) within their first week of employment. Steps: First, download the Authenticator app to your mobile device. Second, log into the MFA enrollment portal using your network credentials. Third, scan the QR code displayed on screen using the Authenticator app. Fourth, enter the 6-digit code generated by the app to confirm enrollment. Fifth, set up a backup method, such as SMS verification, in case your phone is unavailable. If you get a new phone, you must re-enroll in MFA by contacting the IT helpdesk to reset your enrollment, as the old device's codes will no longer be valid."
+  },
+  {
+    "id": 9,
+    "title": "Printer Setup and Common Printing Issues",
+    "content": "To connect to a networked office printer, steps are as follows. First, open Printer Settings on your computer. Second, click 'Add Printer' and search for printers on the network; printers are named by floor and location, for example 'Floor3-EastWing'. Third, select the correct printer and install the driver, which downloads automatically. Fourth, print a test page to confirm the connection. Common issues: If print jobs are stuck in the queue, restart the Print Spooler service or contact IT if you do not have permission to do so. If print quality is poor, the printer may need a toner replacement, which can be requested through the Facilities ticketing system."
+  },
+  {
+    "id": 10,
+    "title": "Reporting a Phishing Email",
+    "content": "If you receive a suspicious email that may be a phishing attempt, do not click any links or download attachments. Steps: First, click the 'Report Phishing' button in the Outlook toolbar, which automatically forwards the email to the Security team and removes it from your inbox. Second, if the button is not available, forward the email as an attachment to security@company.com. Third, if you already clicked a link or entered credentials, immediately change your network password and contact the IT helpdesk to report a possible compromise. The Security team investigates all reports within 24 hours and will notify affected employees if any action is required on their part."
+  }
+]
